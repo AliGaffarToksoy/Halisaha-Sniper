@@ -42,7 +42,7 @@ def run_sniper():
         # 08:29:59.900'de saldırıyı başlatıyoruz (Ağ gecikmesini çalmak için)
         while True:
             now = datetime.now()
-            if now.hour == 19 and now.minute == 3 and now.second == 59 and now.microsecond >= 900000:
+            if now.hour == 8 and now.minute == 29 and now.second == 59 and now.microsecond >= 900000:
                 break
 
         log("🚀 !!! SALDIRI BAŞLADI !!!")
@@ -73,7 +73,7 @@ def run_sniper():
 
         except Exception as e:
             log(f"❌ HATA: {e}")
-            page.screenshot(path="yarın_sabah_hata.png")
+            page.screenshot(path="hata.png")
 
         # Ödeme için 10 dakika açık tut
         time.sleep(600)
